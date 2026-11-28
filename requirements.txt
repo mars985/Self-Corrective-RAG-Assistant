@@ -1,0 +1,29 @@
+# LangGraph / LangChain
+langgraph>=1.0,<2
+langchain-core>=1.0,<2
+langchain-openai>=1.0,<2
+langchain-chroma>=1.0,<2
+langchain-text-splitters>=1.0,<2
+
+# Vector store
+chromadb>=1.0,<2   # 1.x ships prebuilt wheels; 0.x needs a C++ compiler on Windows
+
+# API
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+pydantic>=2.10,<3
+pydantic-settings>=2.7,<3
+python-multipart>=0.0.20,<1
+
+# Ingestion
+httpx>=0.28,<1
+beautifulsoup4>=4.12,<5
+markdownify>=0.14,<2
+
+# Optional extras
+tavily-python>=0.5,<1   # web-search fallback
+streamlit>=1.41,<2      # UI
+
+# Dev
+pytest>=8.3,<9
+pytest-asyncio>=0.25,<2

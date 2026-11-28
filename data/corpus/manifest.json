@@ -1,0 +1,47 @@
+[
+  {
+    "filename": "pydantic_models.md",
+    "title": "Pydantic v2 - Models",
+    "repo_path": "docs/concepts/models.md",
+    "doc_url": "https://docs.pydantic.dev/latest/concepts/models/",
+    "category": "conceptual",
+    "bytes": 59059,
+    "fetched_from": "https://raw.githubusercontent.com/pydantic/pydantic/main/docs/concepts/models.md"
+  },
+  {
+    "filename": "pydantic_validators.md",
+    "title": "Pydantic v2 - Validators",
+    "repo_path": "docs/concepts/validators.md",
+    "doc_url": "https://docs.pydantic.dev/latest/concepts/validators/",
+    "category": "how-to",
+    "bytes": 30386,
+    "fetched_from": "https://raw.githubusercontent.com/pydantic/pydantic/main/docs/concepts/validators.md"
+  },
+  {
+    "filename": "pydantic_fields.md",
+    "title": "Pydantic v2 - Fields",
+    "repo_path": "docs/concepts/fields.md",
+    "doc_url": "https://docs.pydantic.dev/latest/concepts/fields/",
+    "category": "api-reference",
+    "bytes": 27989,
+    "fetched_from": "https://raw.githubusercontent.com/pydantic/pydantic/main/docs/concepts/fields.md"
+  },
+  {
+    "filename": "pydantic_serialization.md",
+    "title": "Pydantic v2 - Serialization",
+    "repo_path": "docs/concepts/serialization.md",
+    "doc_url": "https://docs.pydantic.dev/latest/concepts/serialization/",
+    "category": "how-to",
+    "bytes": 33074,
+    "fetched_from": "https://raw.githubusercontent.com/pydantic/pydantic/main/docs/concepts/serialization.md"
+  },
+  {
+    "filename": "pydantic_migration.md",
+    "title": "Pydantic v1 to v2 - Migration Guide",
+    "repo_path": "docs/migration.md",
+    "doc_url": "https://docs.pydantic.dev/latest/migration/",
+    "category": "troubleshooting",
+    "bytes": 49932,
+    "fetched_from": "https://raw.githubusercontent.com/pydantic/pydantic/main/docs/migration.md"
+  }
+]
